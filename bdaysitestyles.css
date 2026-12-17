@@ -1,7 +1,7 @@
 body {
     font-family: "Happy Monkey";
-    background: linear-gradient(#a2d2ff, #efb0c9);
-    color: #ffffff;
+    background: linear-gradient(#780000, #003049);
+    color: #fdf0d5;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -9,7 +9,7 @@ body {
 
 }
 .img {
-    border: 6px solid #efb0c9;
+    border: 6px solid #003049;
     border-radius: 50%;
     width: 150px;
 }
@@ -17,13 +17,13 @@ h1, h2, h3, h4, p {
   text-shadow: 0px 0px 1px black;
 }
 #bday-age {
-    background: #efb0c9;
+    background: #003049;
     border-radius: 5%;
     padding: 5px 10px;
 
 }
 #bday-date {
-    background: #efb0c9;
+    background: #003049;
     border-radius: 5%;
     padding: 5px 10px;
     margin: 5px 0 10px 0;
@@ -43,7 +43,7 @@ h1, h2, h3, h4, p {
     margin-top: 0px;
 }
 .gift-img {
-    border: 6px solid white;
+    border: 6px #669bbc;
     border-radius: 10px;
     width: 400px;
     height: 400px;
